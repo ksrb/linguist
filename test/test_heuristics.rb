@@ -559,8 +559,10 @@ class TestHeuristics < Minitest::Test
 
   def test_gts_by_heuristics
     assert_heuristics({
-      "Gerber Image" => all_fixtures("Gerber Image", "*.gts"),
-      "Glimmer TS" => all_fixtures("Glimmer TS", "*.gts"),
+      "Gerber Image" => all_fixtures("Gerber Image", "*.gts") +
+                        Dir.glob("#{fixtures_path}/Generic/gts/Gerber Image/*"),
+      "Glimmer TS" => all_fixtures("Glimmer TS", "*.gts") +
+                      Dir.glob("#{fixtures_path}/Generic/gts/Glimmer TS/*"),
     })
   end
 

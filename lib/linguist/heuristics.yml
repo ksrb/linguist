@@ -399,9 +399,9 @@ disambiguations:
 - extensions: ['.gts']
   rules:
   - language: Gerber Image
-    pattern: '^G0.'
+    pattern: '^[DGMT][0-9]{2}\*(?:\r?\n|\r)'
   - language: Glimmer TS
-    negative_pattern: '^G0.'
+    negative_pattern: '^[DGMT][0-9]{2}\*(?:\r?\n|\r)'
 - extensions: ['.h']
   rules:
   - language: Objective-C
